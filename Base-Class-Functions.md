@@ -1,5 +1,13 @@
+## **Class model**
+
 ```
-upload(data_file)
+set_angle_of_incidence(angle)
 ```
 **Arguments**
-* data_file
+* angle in degrees
+
+**Output**
+* n/a
+
+**Notes**
+* value is typically between 42 - 50, but can be found in tech sheet of instrument
