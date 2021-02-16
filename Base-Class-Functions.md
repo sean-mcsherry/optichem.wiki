@@ -68,7 +68,7 @@ set_output_units(units)
 
 ***
 ```
-set_upload(my_file)
+upload(my_file)
 ```
 **Arguments**
 * *myfile* is a text file that includes the two tab-separated columns. The first column is the wavenumber/wavelength/frequency/energy and the second column in the absorbance between 0-1. Here is an example of the first five rows of the data file:<br><br>
@@ -85,5 +85,60 @@ set_upload(my_file)
 
 **Notes**
 * n/a 
+
+***
+```
+set_range(x_min,x_max)
+```
+**Arguments**
+* *x_min* is the desired lower limit on the x-axis range
+* *x_max* is the desired upper limit on the x-axis range
+
+**Output**
+* n/a
+
+**Notes**
+*  This can be done automatically with the span selector matplotlib widget.
+
+***
+```
+auto_peak_find()
+```
+**Arguments**
+* n/a
+
+**Output**
+* n/a
+
+**Notes**
+*  This function is called upon uploading data and to automatically find absorption peaks. The scipy.signal.find_peaks() function locates the peak position and determines the height and width of the peak. A vibrational mode is generated for each peak. The inital resonance frequency of the peak is set to the peak position. The fwhm and peak height are used to set inital conditions for the mode peak intensity and the mode gamma values.
+
+***
+```
+_init_plot()
+```
+**Arguments**
+* n/a
+
+**Output**
+* A figure with 2 subplots.
+
+**Notes**
+* This function is called internally after uploading the data. A span selector is used in the first subplot to select the desired wavelength range. 
+
+***
+```
+unit_conversion(value, input_units, output_units)
+```
+**Arguments**
+* *value* is the parameter that needs a unit conversion
+* *input_units* is the units of the parameter *value*
+* *output_units* is the desired units of the parameter *value*
+
+**Output**
+* *value* is returned but converted from the *input_units* to the *output_units*
+
+**Notes**
+* This function is called internally several times. All units are converted to 'eV' to run the absorbance and optical property models.  
 
 ***
