@@ -1,6 +1,6 @@
 ## **Class model**
 
-$\circC$
+$\degree$
 
 ```
 set_angle_of_incidence(angle)
