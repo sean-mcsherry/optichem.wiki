@@ -1,6 +1,6 @@
 ## **Class model**
 
-$\circ$
+$\circC$
 
 ```
 set_angle_of_incidence(angle)
