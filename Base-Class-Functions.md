@@ -153,6 +153,19 @@ atr_absorbance(value, wL,*params)
 * model_A is the absorbance values given for the *wL* wavelength range
 
 **Notes**
-*   This function is used to calculate the model absorbance spectrum, which is used by our ```start_solver()``` function to fit the experimental data,
+*   This function is used to calculate the model absorbance spectrum, which is used by our ```start_solver()``` function to fit the experimental data. This function uses several internal variables to determine the absorbance spectrum, such as the incidence angle, crystal index, and modeled optical properties of the sample, which are estimated used the ```auto_peak_find()```. 
+
+***
+```
+start_solver()
+```
+**Arguments**
+* n/a
+
+**Output**
+* *best_vals* is list of *params values that are used to best fit the data.
+
+**Notes**
+*   This function implements a non-linear solver ```scipy.optimize.curve_fit()``` to fit the experimental atr absorbance spectrum. The experimental absorpbance spectrum is fit with the function ```atr_absorbance()``` by changing the resonance value, intensity value, and dampening (width broadening) value of each vibrational mode in the system. 
 
 ***
