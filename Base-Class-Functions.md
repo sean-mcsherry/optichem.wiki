@@ -41,3 +41,29 @@ set_n(index)
 *  This is often reported in the SDS of the materials. If not set, the default value is 1. 
 
 ***
+```
+set_input_units(units)
+```
+**Arguments**
+* *units* is the units of the x-axis of the uploaded data, which is frequency, wavelegnth, or energy. Possible options include: '1/cm', 'Hz', 'rad/s', 'um', 'nm', 'm', 'eV'.
+
+**Output**
+* n/a
+
+**Notes**
+*  Typical units for data collected from an ATR/FTIR are 1/cm. 
+
+***
+```
+set_output_units(units)
+```
+**Arguments**
+* *units* is the desired output units of the x-axis of the exported data. Possible options include: '1/cm', 'Hz', 'rad/s', 'um', 'nm', 'm', 'eV'. 
+
+**Output**
+* n/a
+
+**Notes**
+*  If not specified, the output units will be the same as the input units. 
+
+***
