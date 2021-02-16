@@ -235,3 +235,15 @@ save_optical_prop(file_name)
 **Notes**
 *  n/a
 ***
+```
+save_modes(file_name)
+```
+**Arguments**
+* *file_name* a string, which is the desired named of the output pandas.DataFrame. 
+
+**Output**
+* A pandas.DataFrame is generated to save the parameters of the vibrational modes. 
+
+**Notes**
+*  n/a
+***
