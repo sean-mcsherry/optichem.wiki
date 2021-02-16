@@ -1,6 +1,8 @@
 ## **Class model**
 
 $\degree$
+***
+
 
 ```
 set_angle_of_incidence(angle)
@@ -26,3 +28,5 @@ set_crystal_index(angle)
 
 **Notes**
 * Common values include but can be found in tech sheet of instrument
+
+***
