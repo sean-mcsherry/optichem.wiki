@@ -169,3 +169,56 @@ start_solver()
 *   This function implements a non-linear solver ```scipy.optimize.curve_fit()``` to fit the experimental atr absorbance spectrum. The experimental absorpbance spectrum is fit with the function ```atr_absorbance()``` by changing the resonance value, intensity value, and dampening (width broadening) value of each vibrational mode in the system. The total number of fit parameters  is 3n, where n is the number of vibrational modes in the system.
 
 ***
+```
+get_optical_prop(wL,*params)
+```
+**Arguments**
+* *wL* is wavelength data
+* **params* is either a list or tuple of 3n parameters associated with n vibrational modes. Each mode has a resonance value, intensity value, and dampening (width broadening) value. Ultimately, all of these parameters are solved for during the fitting process. 
+
+**Output**
+* N is the complex refractive index, which is calculated using the input *params
+* e_p is the complex permittivity, which is calculated using the input *params
+
+**Notes**
+*   This function is used to retrieve the optical properties of the system based on the vibrational modes. After the fitting process, this function can be used retrieve accurate optical properties of the sample (if a good fit). 
+
+***
+```
+plot_fit(wL,c1='k',c2='r', lw=3)
+```
+**Arguments**
+* *c1* is the color of the experimental data
+* *c2* is the color of the fitted data
+* lw is the lineiwdth of the experimental data. The linewidth of the fitted data is lw/2.
+
+**Output**
+* A figure with 3x1 subplots. The first plot includes the experimental and fitted absorbance spectrum. The second plot is the same as the first, but includes all individual contributions from the underlying vibrational modes (which manifest as absorption peaks). 
+
+**Notes**
+*   n/a
+***
+```
+load_data(my_file)
+```
+**Arguments**
+* *myfile* is a text file that includes the two tab-separated columns. The first column is the wavenumber/wavelength/frequency/energy and the second column in the absorbance between 0-1.
+
+**Output**
+* A figure with 3x1 subplots. The first plot includes the experimental and fitted absorbance spectrum. The second plot is the same as the first, but includes all individual contributions from the underlying vibrational modes (which manifest as absorption peaks). 
+
+**Notes**
+*   This function is different than the ```upload()``` function because it does not call on any other function to find peaks or to initate a plotting sequence. This function is followed by ```load_modes()``` in a script.
+***
+```
+load_modes(*file_names)
+```
+**Arguments**
+* *file_names is one or multiple saved pandas.DataFrame that include the parameters of the vibrational modes of the systems. 
+
+**Output**
+* A figure with 3x1 subplots. The first plot includes the experimental and fitted absorbance spectrum. The second plot is the same as the first, but includes all individual contributions from the underlying vibrational modes (which manifest as absorption peaks). 
+
+**Notes**
+*  n/a
+***
