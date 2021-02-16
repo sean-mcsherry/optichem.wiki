@@ -142,3 +142,17 @@ unit_conversion(value, input_units, output_units)
 * This function is called internally several times. All units are converted to 'eV' to run the absorbance and optical property models.  
 
 ***
+```
+atr_absorbance(value, wL,*params)
+```
+**Arguments**
+* *wL* is wavelength data
+* **params* is either a list or tuple of 3n parameters associated with n vibrational modes. Each mode has a resonance value, intensity value, and dampening (width broadening) value. Ultimately, all of these parameters are solved for during the fitting process. 
+
+**Output**
+* model_A is the absorbance values given for the *wL* wavelength range
+
+**Notes**
+*   This function is used to calculate the model absorbance spectrum, which is used by our ```start_solver()``` function to fit the experimental data,
+
+***
