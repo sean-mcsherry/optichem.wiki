@@ -166,6 +166,6 @@ start_solver()
 * *best_vals* is list of *params values that are used to best fit the data.
 
 **Notes**
-*   This function implements a non-linear solver ```scipy.optimize.curve_fit()``` to fit the experimental atr absorbance spectrum. The experimental absorpbance spectrum is fit with the function ```atr_absorbance()``` by changing the resonance value, intensity value, and dampening (width broadening) value of each vibrational mode in the system. 
+*   This function implements a non-linear solver ```scipy.optimize.curve_fit()``` to fit the experimental atr absorbance spectrum. The experimental absorpbance spectrum is fit with the function ```atr_absorbance()``` by changing the resonance value, intensity value, and dampening (width broadening) value of each vibrational mode in the system. The total number of fit parameters  is 3n, where n is the number of vibrational modes in the system.
 
 ***
