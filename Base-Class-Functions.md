@@ -71,7 +71,7 @@ set_output_units(units)
 upload(my_file)
 ```
 **Arguments**
-* *myfile* is a text file that includes the two tab-separated columns. The first column is the wavenumber/wavelength/frequency/energy and the second column in the absorbance between 0-1. Here is an example of the first five rows of the data file:<br><br>
+* *myfile* is a string, which is the name of a text file that includes the two tab-separated columns. The first column is the wavenumber/wavelength/frequency/energy and the second column in the absorbance between 0-1. Here is an example of the first five rows of the data file:<br><br>
 401 &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0.082727<br>
 402.028&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;0.085270<br>
 403.056&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;0.089266<br>
@@ -214,10 +214,23 @@ load_data(my_file)
 load_modes(*file_names)
 ```
 **Arguments**
-* *file_names is one or multiple saved pandas.DataFrame that include the parameters of the vibrational modes of the systems. 
+* *file_names* is one or multiple saved pandas.DataFrame that include the parameters of the vibrational modes of the systems. 
 
 **Output**
 * A figure with 3x1 subplots. The first plot includes the experimental and fitted absorbance spectrum. The second plot is the same as the first, but includes all individual contributions from the underlying vibrational modes (which manifest as absorption peaks). 
+
+**Notes**
+*  n/a
+***
+```
+save_optical_prop(file_name)
+```
+**Arguments**
+* *file_name* is a string, which is the desired name of the ouput .txt file containing the extracted optical properties of the sample.
+
+**Output**
+* A .txt file is saved in the open directory with 5 columns. The data will be output in 5 columns: wavelength, n, k, real(eps), imag(eps). Here, n and k represent the real and imaginary part of the refractive index. real(eps) and imag(eps) represent the real and imaginary part of the permittivity. Below is an output of the first five columns of the exported .txt file** <br><br>
+*24.93&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.439&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.93e02&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.072&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.56e-02<br>24.87&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.439&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.02e-02&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.073&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.84e-02<br> 24.81&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.440&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.12e02&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.073&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.12e-02<br>24.74&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.440&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.22e-02&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.073&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.42e-02<br>24.68&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.440&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.33e 02&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.074&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.71e-02<br> .....&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;.....&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;.....&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;.....&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;.....*<br>
 
 **Notes**
 *  n/a
