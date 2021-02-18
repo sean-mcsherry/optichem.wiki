@@ -1,4 +1,4 @@
-The classical Lorentz Oscillator (LO) model is describes the permittivity ![eps](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cepsilon) of a material:
+The classical Lorentz Oscillator (LO) model describes the permittivity ![eps](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cepsilon) of a material:
 
 <p align="center">
   <img src="https://latex.codecogs.com/gif.latex?%5Cepsilon%20%3D%20%5Cepsilon_%7B%5Cinfty%7D%20&plus;%20%5Comega%7B_%7Bp%7D%7D%5E%7B2%7D%5Csum_%7B1%7D%5E%7Bn%7D%5Cfrac%7Bf_%7Bs%2Cn%7D%7D%7B%28%5Comega%7B_%7B0%2Cn%7D%7D%5E%7B2%7D%20-%20%5Comega%5E%7B2%7D%29%20-%20i%5Cgamma_%7Bn%7D%5Comega%7D" />
