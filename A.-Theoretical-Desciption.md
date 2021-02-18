@@ -1,3 +1,4 @@
+## The Lorentz Oscillator Model
 The classical Lorentz Oscillator (LO) model describes the permittivity ![eps](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cepsilon) of a material:
 
 <p align="center">
@@ -25,10 +26,10 @@ that is substitued into the original LO model to give us our model formula,
 
 This final form highlights the three important fitting parameters for each vibrational mode ![n](https://latex.codecogs.com/gif.latex?%5Cinline%20n), namely, the resonant frequency ![w0](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cboldsymbol%7B%5Comega_%7B0%7D%7D), the effective strength ![f](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cboldsymbol%7Bf%7D), and the dampening coefficient ![gamma](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cboldsymbol%7B%5Cgamma%7D).
 
-In our code, the total number of vibrational modes in a spectrum is automatically set to the number of absorption peaks in the ATR spectrum. As an initial guess, the resonant frequency ![w0](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cboldsymbol%7B%5Comega_%7B0%7D%7D) of each vibrational mode is set to the position of the peak. As demonstrated in the tutorials, vibrational modes can be added, removed, or dragged to a new location. 
+### Estimating the resonant frequency
+In our code, the total number of vibrational modes in a spectrum is automatically set to the number of absorption peaks in the ATR spectrum. As an initial guess, the resonant frequency ![w0](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cboldsymbol%7B%5Comega_%7B0%7D%7D) of each vibrational mode is set to the position of the peak. As demonstrated in the tutorials, vibrational modes can be added, removed, or dragged to a new location.  
 
-The dampening coefficient ![gamma](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cboldsymbol%7B%5Cgamma%7D) of each vibrational modes is related to the width of the lorentzian peak in the imaginary part of the permittivity, which is closely related to the absoprtion spectrum. As an initial guess, we set ![gamma](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cboldsymbol%7B%5Cgamma%7D) to the fwhm of the absoprtion peak in the spectrum. 
-
+### Estimating the effective strength
 The effective strength ![f](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cboldsymbol%7Bf%7D) of a vibrational mode can be determined by substituting ![w0](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cboldsymbol%7B%5Comega_%7B0%7D%7D) in for ![w](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Comega) in our model formula and solving for ![f](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cboldsymbol%7Bf%7D),
 
 <p align="center">
@@ -37,6 +38,10 @@ The effective strength ![f](https://latex.codecogs.com/gif.latex?%5Cinline%20%5C
 
 Here, the value of the imaginary part of the pemittivity ![eps_imag](https://latex.codecogs.com/gif.latex?%5Cepsilon%22) is unknown. In our model, as an intitial guess, we use the height of the related absoprtion peak to esitmate ![eps_imag](https://latex.codecogs.com/gif.latex?%5Cepsilon%22) in our inital estimation of ![f](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cboldsymbol%7Bf%7D).
 
+### Estimating the dampening coefficient
+The dampening coefficient ![gamma](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cboldsymbol%7B%5Cgamma%7D) of each vibrational modes is related to the width of the lorentzian peak in the imaginary part of the permittivity, which is closely related to the absoprtion spectrum. As an initial guess, we set ![gamma](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cboldsymbol%7B%5Cgamma%7D) to the fwhm of the absoprtion peak in the spectrum.
+
+### Estimating the high-frequency permittivity or refractive index
 Finally, in our model, we use the ```set_n(value)``` function to fix the value of of ![n_inf](https://latex.codecogs.com/gif.latex?%5Cinline%20n_%7B%5Cinfty%7D), which is approximately ![sqrt_e_inf](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Csqrt%7B%5Cepsilon_%7B%5Cinfty%7D%7D). This value is the reported refractive index of the investigated material, which is commonly reported in the materials material and safety data sheet. In practice, it is standard to report ![n_inf](https://latex.codecogs.com/gif.latex?%5Cinline%20n_%7B%5Cinfty%7D) at wavelengths between 600 - 1000nm.
 
 
