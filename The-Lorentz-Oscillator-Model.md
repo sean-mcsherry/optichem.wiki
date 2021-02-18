@@ -12,22 +12,20 @@ In classical dispersion, the sum of oscillator strengths must equal 1.
   <img src="https://latex.codecogs.com/gif.latex?%5Csum_%7B1%7D%5E%7Bn%7D%20f_%7Bs%2Cn%7D%20%3D%201" />
 </p>
 
-Since our model is based on capturing the infrared and not the total EM spectrum, we relax this constraint. Alternatively, we define an effectice oscillator strength ![fs](https://latex.codecogs.com/gif.latex?%5Cinline%20f),  
+Since our model is based on capturing the infrared and not the total EM spectrum, we relax this constraint. Alternatively, we define an effectice oscillator strength ![f](https://latex.codecogs.com/gif.latex?%5Cinline%20f),  
 
 <p align="center">
   <img src="https://latex.codecogs.com/gif.latex?f%3D%5Cfrac%7B%5Comega%7B_%7Bp%7D%7D%5E%7B2%7Df_%7Bs%7D%7D%7B%5Comega%7B_%7B0%7D%7D%5E%7B2%7D%7D" />
 </p>
 
-By defining an effective oscillator strength,
-
-<p align="center">
-  <img src="https://latex.codecogs.com/gif.latex?f_%7Bs%2Cn%7D%5Comega%7B_%7Bp%7D%7D%5E%7B2%7D%3D%20f_%7Bn%7D%5Comega%7B_%7B0%2Cn%7D%7D%5E%7B2%7D" />
-</p>
-
-we come to our final model formula,
+that is substitued into the original LO model to give us our model formula,
 <p align="center">
   <img src="https://latex.codecogs.com/gif.latex?%5Cepsilon%20%3D%20%5Cepsilon_%7B%5Cinfty%7D%20&plus;%20%5Csum_%7B1%7D%5E%7Bn%7D%20%5Cfrac%7Bf_%7Bn%7D%5Comega%7B_%7B0%2Cn%7D%7D%5E%7B2%7D%7D%7B%28%5Comega%7B_%7B0%2Cn%7D%7D%5E%7B2%7D%20-%5Comega%5E%7B2%7D%29-i%5Cgamma_%7Bn%7D%5Comega%7D" />
 </p>
+
+This final form highlights the three important fitting parameters for each vibrational mode ![n](https://latex.codecogs.com/gif.latex?%5Cinline%20n), namely, the resonant frequency ![w0](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Comega_0), the effective strength ![f](https://latex.codecogs.com/gif.latex?%5Cinline%20f), and the dampening coefficient ![gamma](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cgamma).
+
+
 
 
 In our model, we use the ```set_n(value)``` function to fix the value of of ![n_inf}(https://latex.codecogs.com/gif.latex?%5Cinline%20n_%7B%5Cinfty%7D), which is approximately ![sqrt_e_inf](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Csqrt%7B%5Cepsilon_%7B%5Cinfty%7D%7D). This value is the reported refractive index of the investigated material, which is commonly reported in the materials material and safety data sheet. In practice, it is standard to report ![n_inf}(https://latex.codecogs.com/gif.latex?%5Cinline%20n_%7B%5Cinfty%7D) at wavelengths between 600 - 1000nm.
