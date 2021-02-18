@@ -8,5 +8,5 @@ Here, ω_p is the plasma frequency, f_s is the oscillator strength, ω_0 is the 
 
 formula
 
-<img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1">
+<img src="https://render.githubusercontent.com/render/math?math=e^{i +\pi} = -1">
 
