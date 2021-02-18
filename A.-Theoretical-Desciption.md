@@ -45,5 +45,3 @@ The dampening coefficient ![gamma](https://latex.codecogs.com/gif.latex?%5Cinlin
 Finally, in our model, we use the ```set_n(value)``` function to fix the value of of ![n_inf](https://latex.codecogs.com/gif.latex?%5Cinline%20n_%7B%5Cinfty%7D), which is approximately ![sqrt_e_inf](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Csqrt%7B%5Cepsilon_%7B%5Cinfty%7D%7D). This value is the reported refractive index of the investigated material, which is commonly reported in the materials material and safety data sheet. In practice, it is standard to report ![n_inf](https://latex.codecogs.com/gif.latex?%5Cinline%20n_%7B%5Cinfty%7D) at wavelengths between 600 - 1000nm.
 
 
-
-
