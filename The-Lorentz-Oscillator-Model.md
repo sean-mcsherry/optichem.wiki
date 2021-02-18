@@ -12,12 +12,17 @@ In classical dispersion, the sum of oscillator strengths must equal 1.
   <img src="https://latex.codecogs.com/gif.latex?%5Csum_%7B1%7D%5E%7Bn%7D%20f_%7Bs%2Cn%7D%20%3D%201" />
 </p>
 
-Since our model is based on capturing the infrared and not the total EM spectrum, we relax this constraint. Alternatively, we relate the product of the plasma frequency and the oscillator strength in equation 1 to the product of the resonant frequency and the effect oscillator strength
+Since our model is based on capturing the infrared and not the total EM spectrum, we relax this constraint. Alternatively, we define an effectice oscillator strength ![fs](),  
+
+<p align="center">
+  <img src="https://latex.codecogs.com/gif.latex?f_%7Bn%7D%3D%5Cfrac%7B%5Comega%7B_%7Bp%7D%7D%5E%7B2%7Df_%7Bs%2Cn%7D%7D%7B%5Comega%7B_%7B0%2Cn%7D%7D%5E%7B2%7D%7D" />
+</p>
+
+By defining an effective oscillator strength,
 
 <p align="center">
   <img src="https://latex.codecogs.com/gif.latex?f_%7Bs%2Cn%7D%5Comega%7B_%7Bp%7D%7D%5E%7B2%7D%3D%20f_%7Bn%7D%5Comega%7B_%7B0%2Cn%7D%7D%5E%7B2%7D" />
 </p>
-
 
 In our model, we use the ```set_n(value)``` function to fix the value of of ![n_inf}(https://latex.codecogs.com/gif.latex?%5Cinline%20n_%7B%5Cinfty%7D), which is approximately ![sqrt_e_inf](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Csqrt%7B%5Cepsilon_%7B%5Cinfty%7D%7D). This value is the reported refractive index of the investigated material, which is commonly reported in the materials material and safety data sheet. In practice, it is standard to report ![n_inf}(https://latex.codecogs.com/gif.latex?%5Cinline%20n_%7B%5Cinfty%7D) at wavelengths between 600 - 1000nm.
 
