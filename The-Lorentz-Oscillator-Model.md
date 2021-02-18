@@ -6,9 +6,9 @@ Here, ω_p is the plasma frequency, f_s is the oscillator strength, ω_0 is the 
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\epsilon=\epsilon_\infty+\sum_{1}^{n} \frac{f_s}
 
-\sum_{1}^{n}\frac{f_s}
+#\sum_{1}^{n}\frac{f_s}
 
-\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
+#\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
 
 formula
 
