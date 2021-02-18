@@ -1,4 +1,4 @@
-The classical Lorentz Oscillator (LO) model is described as:
+The classical Lorentz Oscillator (LO) model is describes the permittivity ![eps](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cepsilon) of a material:
 
 <p align="center">
   <img src="https://latex.codecogs.com/gif.latex?%5Cepsilon%20%3D%20%5Cepsilon_%7B%5Cinfty%7D%20&plus;%20%5Comega%7B_%7Bp%7D%7D%5E%7B2%7D%5Csum_%7B1%7D%5E%7Bn%7D%5Cfrac%7Bf_%7Bs%2Cn%7D%7D%7B%28%5Comega%7B_%7B0%2Cn%7D%7D%5E%7B2%7D%20-%20%5Comega%5E%7B2%7D%29%20-%20i%5Cgamma_%7Bn%7D%5Comega%7D" />
@@ -23,7 +23,16 @@ that is substitued into the original LO model to give us our model formula,
   <img src="https://latex.codecogs.com/gif.latex?%5Cepsilon%20%3D%20%5Cepsilon_%7B%5Cinfty%7D%20&plus;%20%5Csum_%7B1%7D%5E%7Bn%7D%20%5Cfrac%7Bf_%7Bn%7D%5Comega%7B_%7B0%2Cn%7D%7D%5E%7B2%7D%7D%7B%28%5Comega%7B_%7B0%2Cn%7D%7D%5E%7B2%7D%20-%5Comega%5E%7B2%7D%29-i%5Cgamma_%7Bn%7D%5Comega%7D" />
 </p>
 
-This final form highlights the three important fitting parameters for each vibrational mode ![n](https://latex.codecogs.com/gif.latex?%5Cinline%20n), namely, the resonant frequency ![w0](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Comega_0), the effective strength ![f](https://latex.codecogs.com/gif.latex?%5Cinline%20f), and the dampening coefficient ![gamma](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cgamma).
+This final form highlights the three important fitting parameters for each vibrational mode ![n](https://latex.codecogs.com/gif.latex?%5Cinline%20n), namely, the resonant frequency ![w0](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cboldsymbol%7B%5Comega_%7B0%7D%7D), the effective strength ![f](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cboldsymbol%7Bf%7D), and the dampening coefficient ![gamma](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cboldsymbol%7B%5Cgamma%7D).
+
+In our code, the total number of vibrational modes in a spectrum is automatically set to the number of absorption peaks in the ATR spectrum. The resonant frequency ![w0](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cboldsymbol%7B%5Comega_%7B0%7D%7D) of each vibrational mode is set to the position of the peak as an initail guess. As demonstrated in the tutorials, vibrational modes can be added, removed, or dragged to a new location. 
+
+The dampening coefficient ![gamma](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cboldsymbol%7B%5Cgamma%7D) of each vibrational modes is related to the width of the lorentzian peak in the permittivity. As an initial guess, we set ![gamma](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cboldsymbol%7B%5Cgamma%7D) to the fwhm of the absoprtion peak in the spectrum. 
+
+The effective strength ![f](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cboldsymbol%7Bf%7D) of each vibrational modes is related to height or intensity of the lorentzian peak in the permittivity
+
+
+
 
 
 
