@@ -6,5 +6,6 @@ Here, ω_p is the plasma frequency, f_s is the oscillator strength, ω_0 is the 
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
 
+formula
 
 ![formula](https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1)
