@@ -10,7 +10,7 @@ In classical dispersion, the sum of oscillator strengths must equal 1.
 
 <p align="center">
   <img src="https://latex.codecogs.com/gif.latex?%5Csum_%7B1%7D%5E%7Bn%7D%20f_%7Bs%2Cn%7D%20%3D%201" />
-</p>
+</p>,
 
 Since our model is based on capturing the infrared and not the total EM spectrum, we relax this constraint. Alternatively, we define an effectice oscillator strength ![fs](https://latex.codecogs.com/gif.latex?%5Cinline%20f),  
 
