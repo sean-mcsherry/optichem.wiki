@@ -8,5 +8,5 @@ Here, ![w_p](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Comega%7B_%7Bp%7
 
 
 
-
+![w](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Comega%7B_%7Bp%7D%7D%5E%7B2%7D)
 
