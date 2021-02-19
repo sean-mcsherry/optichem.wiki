@@ -33,7 +33,7 @@ For an ATR system, the only unknown vairbale is the refractive index of the samp
 
 ## The Lorentz Oscillator Model
 
-The Lorentx Oscillator model is used to describe the permittivity ![eps](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cepsilon) of a sample material, which is used to express the interaction of electromagnetic radiation with matter. Specifically, the LO model describes the interaction between an electric field and an electron as harmonic oscillation. This simple physical description can be used to accurately describe the permittivity, which, in turn, is used to describe optical absorption. 
+The Lorentz Oscillator model is used to describe the permittivity ![eps](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cepsilon) of a sample material, which is used to express the interaction of electromagnetic radiation with matter. Specifically, the LO model describes the interaction between an electric field and an electron as harmonic oscillation. This simple physical description can be used to accurately describe the permittivity, which, in turn, is used to describe optical absorption. 
 
 Simply put, a sample's absoprtion spectrum can be described through discrete or a combination of peaks. These peaks are directly related to the permittivity of a material. The related peak in the materials permittivity is modeled as a harmonic oscillator, or in broader terms, a vibrational mode. Each vibrational mode has a set of 3 parameters (discussed later) which help to desribe its resonant frequency, along with strength (intensity), and dampening characteristics. 
 
