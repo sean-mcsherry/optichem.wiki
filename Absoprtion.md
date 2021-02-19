@@ -27,4 +27,5 @@ The reflection at the interface can be modeled as the average of s-and p-polariz
 </p>
 
 
+For an ATR system, the only unknown vairbale is the refractive index of the sample ![ns](https://latex.codecogs.com/gif.latex?n_%7Bsample%7D). The purpose of our python program is to solve for the refractive index of the sample by fitting experimental absoprtion measurements. To do this, we apply a physical model, the Lorentz Oscillator model, to describe the optical properties of the sample.
 
