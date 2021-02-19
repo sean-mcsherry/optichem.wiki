@@ -1,1 +1,1 @@
-Welcome to the optichem wiki!
+wiki in progress..please see theoretical description
