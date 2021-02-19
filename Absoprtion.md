@@ -11,3 +11,10 @@ ATR is a form of IR spectrscocpy that provides information about the absorptive 
 If the incidence angle is greater than the critical angle, the IR beam is total reflected at the sample-crystal interface and sent back to the photodetector. The reflectance spectrum produced by an ATR is determined by measuring and comparing the intensity of the reflected and incident beams. As the sample reflects at the sample-crystal interface, an evanescent field is generated in the sample which decays exponentially on the order of the wavelength. As a result, the intensity of light returning to the sample is weaker, signifying absoprtion in the sample. The absorption ![A](https://latex.codecogs.com/gif.latex?A) can be simply modeled as ![R](https://latex.codecogs.com/gif.latex?%5Cinline%201-R), considering there is negligible or no tranmission of light. 
 
 The reflection at the interface can be modeled as the sum s-,p-polarizied Fresnel reflection coefficients, 
+
+<p align="center">
+  <img src="https://latex.codecogs.com/gif.latex?R%20%3D%20%5Cfrac%7B%28%5Cleft%20%7Cr_%7Bs%7D%20%5Cright%20%7C%5E2%20&plus;%20%5Cleft%20%7Cr_%7Bp%7D%20%5Cright%20%7C%5E2%29%7D%7B2%7D" />
+</p>
+
+
+
