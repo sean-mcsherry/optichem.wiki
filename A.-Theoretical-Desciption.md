@@ -37,6 +37,8 @@ The Lorentx Oscillator model is used to describe the permittivity ![eps](https:/
 
 Simply put, a sample's absoprtion spectrum can be described through discrete or a combination of peaks. These peaks are directly related to the permittivity of a material. The related peak in the materials permittivity is modeled as a harmonic oscillator, or in broader terms, a vibrational mode. Each vibrational mode has a set of 3 parameters (discussed later) which help to desribe its resonant frequency, along with strength (intensity), and dampening characteristics. 
 
+A more detailed and fine-tuned description of the LO model can be found [here](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-007-electromagnetic-energy-from-motors-to-lasers-spring-2011/readings/MIT6_007S11_lorentz.pdf)
+
 
 ### Classical Description
 The classical Lorentz Oscillator (LO) model describes the permittivity ![eps](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cepsilon) of a material:
