@@ -17,4 +17,8 @@ The reflection at the interface can be modeled as the sum s-,p-polarizied Fresne
 </p>
 
 
+<p align="center">
+  <img src="https://latex.codecogs.com/gif.latex?r_%7Bs%7D%20%3D%20%5Cfrac%7Bn_%7Bcrystal%7D%5Ccos%28%5Ctheta_i%29%20-n_%7Bsample%7D%5Ccos%28%5Csin%5E%7B-1%7D%5Cleft%20%5B%20%5Cfrac%7Bn_%7Bcrystal%7D%7D%7Bn_%7Bsample%7D%7D%5Csin%28%5Ctheta_i%29%20%5Cright%20%5D%29%7D%7Bn_%7Bcrystal%7D%5Ccos%28%5Ctheta_i%29%20&plus;n_%7Bsample%7D%5Ccos%28%5Csin%5E%7B-1%7D%5Cleft%20%5B%20%5Cfrac%7Bn_%7Bcrystal%7D%7D%7Bn_%7Bsample%7D%7D%5Csin%28%5Ctheta_i%29%20%5Cright%20%5D%29%7D" />
+</p>
+
 
